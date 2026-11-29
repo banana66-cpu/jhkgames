@@ -128,7 +128,9 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
 .games:has(#f-action:checked) .card:not([data-cat~="action"]),
 .games:has(#f-puzzle:checked) .card:not([data-cat~="puzzle"]),
 .games:has(#f-tactics:checked)  .card:not([data-cat~="tactics"]),
-.games:has(#f-simulator:checked)  .card:not([data-cat~="simulator"]) {
+.games:has(#f-simulator:checked)  .card:not([data-cat~="simulator"]),
+.games:has(#f-2D:checked)  .card:not([data-cat~="2D"]),
+.games:has(#f-3D:checked)  .card:not([data-cat~="3D"]){
   display: none;
 }
 
