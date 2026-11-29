@@ -172,7 +172,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
   border-bottom: 3px solid var(--ink);
 }
 
-.info { display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 1.1rem 1.25rem 4rem; }
+.info { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.5rem; padding: 1.1rem 1.25rem 4rem; }
+.info h3, .info p { flex: 0 0 100%; }
 .info h3 { font-size: 1.5rem; }
 .info p { margin: 0; font-size: 0.95rem; line-height: 1.55; }
 
