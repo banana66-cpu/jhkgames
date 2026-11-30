@@ -126,6 +126,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
 /* 선택한 카테고리가 아닌 카드는 숨김 */
 .games:has(#f-casual:checked) .card:not([data-cat~="casual"]),
 .games:has(#f-action:checked) .card:not([data-cat~="action"]),
+.games:has(#f-puzzle:checked) .card:not([data-cat~="puzzle"]),
 .games:has(#f-tactics:checked)  .card:not([data-cat~="tactics"]),
 .games:has(#f-simulator:checked)  .card:not([data-cat~="simulator"]),
 .games:has(#f-horror:checked)  .card:not([data-cat~="horror"]),
