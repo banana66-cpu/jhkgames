@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚗%3C/text%3E%3C/svg%3E">
-<title>3D 드라이빙 게임</title>
+<title>지훈 드라이빙</title>
 <style>
 :root{--bg:#10162b;--fg:#fff;--panel:rgba(10,14,30,.72);--accent:#ffb020;--btn:rgba(255,255,255,.2);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10162b;--fg:#fff;--panel:rgba(10,14,30,.72)}}
@@ -27,7 +27,7 @@ button{font:inherit;color:inherit;border:0}
 #bn{position:fixed;top:calc(env(safe-area-inset-top,0px) + 64px);left:0;right:0;text-align:center;font-size:22px;font-weight:800;opacity:0;transition:opacity .8s;pointer-events:none;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 </style></head><body>
 <div id="hud"><div>점수<small id="sc">0 m</small><small id="hi">최고 0 m</small></div><div style="text-align:right">속도<small id="sp">0 km/h</small></div></div>
-<div id="bn"></div><div id="wn"></div><div id="bs"></div><button id="mt">🔊</button><div id="ov"><h1>3D 드라이빙</h1><p id="msg">굽이진 도로를 달리며 앞차를 피하세요. 풍경이 계속 바뀝니다.<br>← → 조향 · ↑ 가속 · ↓ 브레이크 (모바일은 버튼)</p><button id="go">시작하기</button><div id="cs" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"></div></div>
+<div id="bn"></div><div id="wn"></div><div id="bs"></div><button id="mt">🔊</button><div id="ov"><h1>지훈 드라이빙</h1><p id="msg">굽이진 도로를 달리며 앞차를 피하세요. 풍경이 계속 바뀝니다.<br>← → 조향 · ↑ 가속 · ↓ 브레이크 (모바일은 버튼)</p><button id="go">시작하기</button><div id="cs" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"></div></div>
 <div id="ctl"><div><button id="bl">◀</button><button id="br">▶</button></div><div><button id="bo">🚀</button><button id="bb">■</button><button id="bg">▲</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
