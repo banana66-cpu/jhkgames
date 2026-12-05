@@ -153,7 +153,7 @@ function draw(){
   if(state==='ready'){text('터치해서 시작!',W/2,H/2-120,30)}
   if(state==='menu'){
     ctx.fillStyle='rgba(0,0,0,.22)';ctx.fillRect(0,0,W,H);
-    text('플래피 버드',W/2,H/2-170,48,'#ffd23f');
+    text('플래피 지훈',W/2,H/2-170,48,'#ffd23f');
     text('최고 점수 '+best,W/2,H/2+110,24);
     ctx.globalAlpha=0.6+0.4*Math.sin(performance.now()/300);
     text('터치해서 시작',W/2,H/2+180,28);ctx.globalAlpha=1;
