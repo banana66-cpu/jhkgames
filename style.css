@@ -131,7 +131,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
 .games:has(#f-simulator:checked)  .card:not([data-cat~="simulator"]),
 .games:has(#f-horror:checked)  .card:not([data-cat~="horror"]),
 .games:has(#f-2D:checked)  .card:not([data-cat~="2D"]),
-.games:has(#f-3D:checked)  .card:not([data-cat~="3D"]){
+.games:has(#f-3D:checked)  .card:not([data-cat~="3D"]),
+.games:has(#f-season:checked)  .card:not([data-cat~="season"]){
   display: none;
 }
 
